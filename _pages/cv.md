@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 <h2>Employment</h2> 
-* Assistant Professor, Kavli Institute for Astronomy and Astrophysics, Peking University, start September 2026
+* Assistant Professor, Kavli Institute for Astronomy and Astrophysics, Peking University, 2026-
 * Miller Fellow, UC Berkeley, 2023-2026
 
 <h2>Education</h2>  
