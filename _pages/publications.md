@@ -5,13 +5,12 @@ permalink: /publications/
 author_profile: true
 ---
 
-* First author papers on [ADS](https://ui.adsabs.harvard.edu/user/libraries/C4C4GsokRuGh8iqv2eRaGg) 
-* All papers on [ADS](https://ui.adsabs.harvard.edu/user/libraries/iAGbJO3XR5GflQwi6SMwRw)
+* First author papers on [SciX](https://scixplorer.org/user/libraries/C4C4GsokRuGh8iqv2eRaGg)
+* All papers on [SciX](https://scixplorer.org/user/libraries/iAGbJO3XR5GflQwi6SMwRw)
 
-<h2>First Author Journal Submission</h2> 
-* [15] Yao, Y., Chornock, R., Mummery, A., et al., 2026, submitted, AT2024lhc and AT2024kmq in the landscape of featureless tidal disruption events
+<h2>First Author Journal Publications</h2>
 
-<h2>First Author Journal Publications</h2> 
+* [15] Yao, Y., Chornock, R., Mummery, A., et al., 2026, MNRAS, [549, stag920](https://doi.org/10.1093/mnras/stag920), AT2024lhc and AT2024kmq in the landscape of featureless tidal disruption events
 * [14] Yao, Y., Alexander, K., Lu, W., et al., 2025, ApJ, 993, [198](https://iopscience.iop.org/article/10.3847/1538-4357/ae08b3) Optically Overluminous TDEs: Outflow Properties and Implications for Extremely Relativistic Disruptions
 * [13] Yao, Y., Chornock, R., Ward, C., et al., 2025, ApJL, 985, [48](https://iopscience.iop.org/article/10.3847/2041-8213/add7de) A Massive Black Hole 0.8 kpc from the Host Nucleus Revealed by the Offset Tidal Disruption Event AT2024tvd
 * [12] Yao, Y., Guolo, M., Tombesi, F., et al., 2024, ApJ, 976, [1](https://iopscience.iop.org/article/10.3847/1538-4357/ad7d93) Subrelativistic Outflow and Hours-timescale Large-amplitude X-Ray Dips during Super-Eddington Accretion onto a Low-mass Massive Black Hole in the Tidal Disruption Event AT2022lri
