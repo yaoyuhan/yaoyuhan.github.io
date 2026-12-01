@@ -10,6 +10,8 @@ author_profile: true
 
 <h2>First Author Journal Publications</h2>
 
+* [16] Yao, Y., Chornock, R., Sfaradi, I., et al., 2026, submitted, [arXiv:2611.33768](https://arxiv.org/abs/2611.33768), AT2024dky as an Off-nuclear Tidal Disruption Event Candidate
+
 * [15] Yao, Y., Chornock, R., Mummery, A., et al., 2026, MNRAS, [549, stag920](https://doi.org/10.1093/mnras/stag920), AT2024lhc and AT2024kmq in the landscape of featureless tidal disruption events
 * [14] Yao, Y., Alexander, K., Lu, W., et al., 2025, ApJ, 993, [198](https://iopscience.iop.org/article/10.3847/1538-4357/ae08b3) Optically Overluminous TDEs: Outflow Properties and Implications for Extremely Relativistic Disruptions
 * [13] Yao, Y., Chornock, R., Ward, C., et al., 2025, ApJL, 985, [48](https://iopscience.iop.org/article/10.3847/2041-8213/add7de) A Massive Black Hole 0.8 kpc from the Host Nucleus Revealed by the Offset Tidal Disruption Event AT2024tvd
