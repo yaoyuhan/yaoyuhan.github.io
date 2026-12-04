@@ -35,6 +35,7 @@ author_profile: true
 | | J. J. Condon & S. M. Ransom, *Essential Radio Astronomy* (2016) |
 | | T. L. Wilson, K. Rohlfs & S. Hüttemeister, *Tools of Radio Astronomy* (2013) |
 | | [J. Buchner](https://arxiv.org/search/astro-ph?searchtype=author&query=Buchner,+J) & [P. Boorman](https://arxiv.org/search/astro-ph?searchtype=author&query=Boorman,+P), [*Statistical Aspects of X-ray Spectral Analysis*](https://arxiv.org/abs/2309.05705) (2023) |
+| | [arXiv:2609.13323](https://arxiv.org/abs/2609.13323) |
 | **教员** | 姚雨含；科维理所219；[yyao@pku.edu.cn](mailto:yyao@pku.edu.cn) |
 | | 【答疑时间】每周日20:00-20:45（建议提前联系，以免空跑） |
 | **课件** | TBD |
