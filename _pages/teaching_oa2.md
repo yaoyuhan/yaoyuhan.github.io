@@ -13,15 +13,25 @@ author_profile: true
 
 ### Spring 2027, Peking University
 
-本课程是实测天体物理系列的第二门课，面向已具备天体物理基础与基本光学与红外数据处理能力的学生，系统讲授高能（主要为X射线）与射电波段的天文观测原理与数据分析方法。修完本课程后，学生应能够：
+This is the second course in the Observational Astrophysics series. It is designed for students who already have a background in astrophysics and basic skills in optical and infrared data reduction, and it systematically covers the observing principles and data-analysis methods of high-energy (mainly X-ray) and radio astronomy. After completing this course, students should be able to:
 
-1. 解释高能光子在探测器中的主要相互作用过程；
-2. 理解 X 射线探测原理和方法；
-3. 完成 X 射线数据的图像、能谱与时变分析；
-4. 理解射电单天线与干涉阵列的观测原理；
-5. 将暂现源的射电观测量与电子能量分布、磁场等物理量关联起来；
-6. 了解多信使天文学与时域巡天的基本格局；
-7. 具备撰写观测申请的能力，清晰论证其科学价值与技术可行性。
+- explain the main interaction processes of high-energy photons in detectors;
+- understand the principles and methods of X-ray detection;
+- carry out imaging, spectral, and timing analysis of X-ray data;
+- understand the observing principles of radio single-dish telescopes and interferometric arrays;
+- relate the radio observables of transients to physical quantities such as the electron energy distribution and the magnetic field;
+- describe the overall landscape of multi-messenger astronomy and time-domain surveys;
+- write an observing proposal that clearly argues its scientific value and technical feasibility.
+
+<div style="display: flex; justify-content: center;">
+<img src="/images/oa2_em_window.png" width="700" alt="Atmospheric opacity versus wavelength, with the high-energy and radio bands covered by this course marked">
+</div>
+<p align="center">
+<font color="blue"><b>This course covers a very wide range of the electromagnetic spectrum</b></font><br>
+<small>from X-rays and γ-rays (above ~0.2 keV), observable only from space, to radio waves from sub-mm to meter wavelengths, observable from the ground. Base figure: NASA, via Wikimedia Commons.</small>
+</p>
+
+Why teach X-ray and radio together? Energetic astrophysical processes are often accompanied by bright X-ray and radio emission. X-rays probe hot plasma and the regions closest to compact objects, while radio emission traces relativistic electrons and magnetic fields in outflows and shocks. Observing both gives a much more complete picture of the same event.
 
 ## General Information
 
