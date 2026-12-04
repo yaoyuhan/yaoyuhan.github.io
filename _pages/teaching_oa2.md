@@ -33,6 +33,14 @@ This is the second course in the Observational Astrophysics series. It is design
 
 Why teach X-ray and radio together? Energetic astrophysical processes are often accompanied by bright X-ray and radio emission. X-rays probe hot plasma and the regions closest to compact objects, while radio emission traces relativistic electrons and magnetic fields in outflows and shocks. Observing both gives a much more complete picture of the same event.
 
+<div style="display: flex; justify-content: center;">
+<img src="/images/oa2_m87_multiwavelength.jpg" width="700" alt="M87 imaged from radio to gamma rays at different resolutions">
+</div>
+<p align="center">
+<font color="blue"><b>M87 from radio to γ-rays</b></font><br>
+<small>The jet of M87 seen at different wavelengths and resolutions: the large-scale jet at low radio frequencies, the core at sub-mm wavelengths, and the large-scale jet in the highest-resolution optical and X-ray images. Figure 1 of <a href="https://doi.org/10.1038/s41550-021-01535-5">B. Bandyopadhyay, <i>Nature Astronomy</i> 6, 14 (2022)</a>. Credit: The EHT Multi-wavelength Science Working Group; the EHT Collaboration; ALMA (ESO/NAOJ/NRAO); the EVN; the EAVN Collaboration; VLBA (NRAO); the GMVA; the Hubble Space Telescope; the Neil Gehrels Swift Observatory; the Chandra X-ray Observatory; the Nuclear Spectroscopic Telescope Array; the Fermi-LAT Collaboration; the H.E.S.S. collaboration; the MAGIC collaboration; the VERITAS collaboration; NASA and ESA; compiled by J. C. Algaba.</small>
+</p>
+
 ## General Information
 
 | | |
