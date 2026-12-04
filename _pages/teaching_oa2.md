@@ -13,7 +13,7 @@ author_profile: true
 
 ### Spring 2027, Peking University
 
-This is the second course in the Observational Astrophysics series. It is designed for students who already have a background in astrophysics and basic skills in optical and infrared data reduction, and it systematically covers the observing principles and data-analysis methods of high-energy (mainly X-ray) and radio astronomy. After completing this course, students should be able to:
+This is the second course in the Observational Astrophysics series. It is designed for students who already have a background in astrophysics and basic skills in optical and infrared data reduction, and it covers the observing principles and data-analysis methods of high-energy (mainly X-ray) and radio astronomy. After completing this course, students should be able to:
 
 - explain the main interaction processes of high-energy photons in detectors;
 - understand the principles and methods of X-ray detection;
@@ -21,7 +21,8 @@ This is the second course in the Observational Astrophysics series. It is design
 - understand the observing principles of radio single-dish telescopes and interferometric arrays;
 - relate the radio observables of transients to physical quantities such as the electron energy distribution and the magnetic field;
 - describe the overall landscape of multi-messenger astronomy and time-domain surveys;
-- write an observing proposal that clearly argues its scientific value and technical feasibility.
+- write an observing proposal that clearly argues its scientific value and technical feasibility;
+- clearly present the ideas of the proposal to other professionals.
 
 <div style="display: flex; justify-content: center;">
 <img src="/images/oa2_em_window.png" width="700" alt="Atmospheric opacity versus wavelength, with the high-energy and radio bands covered by this course marked">
@@ -52,11 +53,11 @@ Why teach X-ray and radio together? Energetic astrophysical processes are often 
 | **参考书** | M. S. Longair, *High Energy Astrophysics* (2011) |
 | | J. J. Condon & S. M. Ransom, *Essential Radio Astronomy* (2016) |
 | | T. L. Wilson, K. Rohlfs & S. Hüttemeister, *Tools of Radio Astronomy* (2013) |
-| | [J. Buchner](https://arxiv.org/search/astro-ph?searchtype=author&query=Buchner,+J) & [P. Boorman](https://arxiv.org/search/astro-ph?searchtype=author&query=Boorman,+P), [*Statistical Aspects of X-ray Spectral Analysis*](https://arxiv.org/abs/2309.05705) (2023) |
-| | [arXiv:2609.13323](https://arxiv.org/abs/2609.13323) |
+| | J. Buchner & P. Boorman, [*Statistical Aspects of X-ray Spectral Analysis*](https://arxiv.org/abs/2309.05705) (2023) |
+| | Lee et al., [*An X-ray Data Primer: What I Wish I Knew When Starting X-ray Astronomy*](https://arxiv.org/abs/2609.13323) (2026) |
 | **教员** | 姚雨含；科维理所219；[yyao@pku.edu.cn](mailto:yyao@pku.edu.cn) |
 | | 【答疑时间】每周日20:00-20:45（建议提前联系，以免空跑） |
-| **课件** | TBD |
+| **课件与作业** | TBD |
 
 ## Contents
 
