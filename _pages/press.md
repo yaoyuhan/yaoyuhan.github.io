@@ -5,6 +5,9 @@ permalink: /press/
 author_profile: true
 ---
 
+<h2>Profile</h2>
+* [Featured in the Spring 2025 Newsletter (Miller Institute for Basic Research in Science, UC Berkeley)](https://miller.berkeley.edu/media/236/download?inline&size=4197557&extension=png?)
+
 <h2>Wandering Black Holes Revealed by Off-nuclear TDEs</h2>
 * [Not one, but two massive black holes are eating away at this galaxy (Berkeley News)](https://news.berkeley.edu/2025/05/08/not-one-but-two-massive-black-holes-are-eating-away-at-this-galaxy/)
 * [NASA’s Hubble Pinpoints Roaming Massive Black Hole (NASA News)](https://science.nasa.gov/missions/hubble/nasas-hubble-pinpoints-roaming-massive-black-hole/)
