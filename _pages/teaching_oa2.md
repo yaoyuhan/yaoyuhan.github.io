@@ -50,7 +50,8 @@ Why teach X-ray and radio together? Energetic astrophysical processes are often 
 | **时间地点** | 周四5-6节（13:00–14:50）；理科二号楼2907 |
 | **主要面向群体** | 天文系本科生，以及有志于研究生阶段从事天体物理观测研究的同学 |
 | **成绩评定** | 百分制 |
-| **参考书** | M. S. Longair, *High Energy Astrophysics* (2011) |
+| **参考资料** | M. S. Longair, *High Energy Astrophysics* (2011) |
+| | C. Bambi & A. Santangelo (eds.), *Handbook of X-ray and Gamma-ray Astrophysics* (2024) |
 | | J. J. Condon & S. M. Ransom, *Essential Radio Astronomy* (2016) |
 | | T. L. Wilson, K. Rohlfs & S. Hüttemeister, *Tools of Radio Astronomy* (2013) |
 | | J. Buchner & P. Boorman, [*Statistical Aspects of X-ray Spectral Analysis*](https://arxiv.org/abs/2309.05705) (2023) |
