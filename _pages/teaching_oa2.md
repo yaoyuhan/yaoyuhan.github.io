@@ -52,9 +52,10 @@ Why teach X-ray and radio together? Energetic astrophysical processes are often 
 | **成绩评定** | 百分制 |
 | **参考资料** | M. S. Longair, *High Energy Astrophysics* (2011) |
 | | C. Bambi & A. Santangelo (eds.), *Handbook of X-ray and Gamma-ray Astrophysics* (2024) |
+| | &nbsp;&nbsp;重点章节：Ch. 1 *A Chronological History of X-ray Astronomy Missions*；Ch. 2 *X-ray Optics for Astrophysics: A Historical Review*；Ch. 15 *X-ray Detectors for Astrophysics*；Ch. 144 *Statistical Aspects of X-ray Spectral Analysis* |
 | | J. J. Condon & S. M. Ransom, *Essential Radio Astronomy* (2016) |
 | | T. L. Wilson, K. Rohlfs & S. Hüttemeister, *Tools of Radio Astronomy* (2013) |
-| | J. Buchner & P. Boorman, [*Statistical Aspects of X-ray Spectral Analysis*](https://arxiv.org/abs/2309.05705) (2023) |
+| | [21st NRAO Synthesis Imaging Workshop](https://science.nrao.edu/science/meetings/2026/2026_siw) (2026)：讲义与录像 |
 | | Lee et al., [*An X-ray Data Primer: What I Wish I Knew When Starting X-ray Astronomy*](https://arxiv.org/abs/2609.13323) (2026) |
 | **教员** | 姚雨含；科维理所219；[yyao@pku.edu.cn](mailto:yyao@pku.edu.cn) |
 | | 【答疑时间】每周日20:00-20:45（建议提前联系，以免空跑） |
